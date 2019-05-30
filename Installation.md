@@ -1,4 +1,4 @@
-#This Page covers the setup and initialisation of the controller board and solenoid valve NOT the Plumbing!
+# This Page covers the setup and initialisation of the controller board and solenoid valve NOT the Plumbing!
 To setup the moisture manager you will need to hook up the Arduino to a DC power supply of between 6-12 volts.
 All the sensors are Pre-Soldered so you don't need to worry about that! 😄 
 <Image of the M.M hooked up to a D.C power supply>
