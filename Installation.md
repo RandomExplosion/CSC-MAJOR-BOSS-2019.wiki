@@ -11,7 +11,8 @@ Then you will need to wire your solenoid to the relay - Powered by a 24v AC powe
 ### 2. Place The Sprinkler Over the plant. (You can toggle different sprinklers by twisting the green Knob)
 ![A Halo Of Moistifying](https://github.com/RandomExplosion/CSC-MAJOR-BOSS-2019/blob/master/GitHub%20Doc%20Images/Sprinkler%20Placement.jpg)
 
-### 3. Add Moisture sensors. One as Close to the sprinklers as possible and one as far away from any sprinklers as possible. ![MOISTURE](https://github.com/RandomExplosion/CSC-MAJOR-BOSS-2019/blob/master/GitHub%20Doc%20Images/Sensor%20Placement.jpg)
+### 3. Add Moisture sensors. One as Close to the sprinklers as possible and one as far away from any sprinklers as possible. 
+![MOISTURE](https://github.com/RandomExplosion/CSC-MAJOR-BOSS-2019/blob/master/GitHub%20Doc%20Images/Sensor%20Placement.jpg)
 
 ### 4. Hook up the Solenoid and 24v Power Supply to the relay. (Ignore Sinful Soldering)
 ![*Whoever* did this soldering deserves to die](https://github.com/RandomExplosion/CSC-MAJOR-BOSS-2019/blob/master/GitHub%20Doc%20Images/Relay.jpg)
